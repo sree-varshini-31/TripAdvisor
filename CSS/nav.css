@@ -1,0 +1,116 @@
+@import url("./section.css");
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Trip Sans VF", "Trip Sans", Arial, sans-serif;
+}
+
+#nav{
+    /* border: 2px solid; */
+    height: 66px;
+    width: 100%;
+    display: flex;
+    /* justify-content: flex-start; */
+    flex-direction: row;
+    margin-top: 20px;
+}
+
+#nav img{
+    /* border: 2px solid; */
+    width: 200px;
+    height: 36px;
+    margin-left: 60px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+#nav ol{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    align-items: center;
+    margin-left: 170px;
+    /* padding-left: 30px; */
+    /* font: normal 700 16px / 21px "Trip Sans VF", "Trip Sans", arial, sans-serif; */
+    font: normal 700 16px / 21px "Trip Sans VF", "Trip Sans", arial, sans-serif;
+    color: #002b11;
+    cursor: pointer;
+}
+
+#nav ol li{
+    padding-left: 30px;
+    /* border: 2px solid; */
+    color: #1a4029;
+    cursor: pointer;
+    background-color: #fff;
+}
+
+#nav ol li:hover{
+    border: 2px solid;
+    border-color: #e5e5e5;
+    border-radius: 1000px;
+     padding: 9.5px 16px;
+     background-color: #e5e5e5;
+
+}
+
+#nav div button{
+    /* border: 2px solid; */
+    display: flex;
+    flex-direction: row;
+    /* align-items: center; */
+    width: 100px;
+    height: 30px;
+    margin-left: 130px;
+    margin-top: 15px;
+    padding: 10px;
+    padding-left: 20px;
+    gap: 10px;
+    background-color: transparent;
+    font-weight: 700;
+    color: #002b11;
+    border-color: transparent;
+    /* padding-left: 50px; */
+    position: relative;
+    left: 120px;
+}
+
+#nav div button div{
+    height: 22px;
+    width: 1px;
+    background-color: #dfe1df;
+    font: normal 700 16px / 21px "Trip Sans VF", "Trip Sans", arial, sans-serif;
+}
+
+#nav div button:hover{
+    border-radius: 1000px;
+    cursor: pointer;
+    background-color: #e0e0e0;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    /* border-color: transparent; */
+
+
+}
+
+#nav a{
+    /* border: 2px solid; */
+    margin-left: 150px;
+    height: 40px;
+    margin-top: 15px;
+    width: 90px;
+    background-color: #002b11;
+    color: #f7f7f7;
+    border-radius: 1000px;
+    text-decoration: none;
+    padding-top: 10px;
+    padding-left: 20px;
+    cursor: pointer;
+}
+
+#nav a:hover{
+    opacity: 0.8;
+}

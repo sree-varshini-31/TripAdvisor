@@ -1,0 +1,1466 @@
+#section1{
+    /* border: 2px solid; */
+    width: 100%;
+    height: 120vh;
+    /* padding-left: 400px;
+    padding-top: 50px; */
+}
+
+#section1 h1{
+    letter-spacing: .02em;
+    color: #002b11;
+    text-align: center;
+    font-size: 3em;
+    font-weight: 600;
+    font-family: "Trip Sans VF", "Trip Sans", Arial, sans-serif;
+    padding-top: 50px;
+}
+
+#section1 #sub-section1{
+    display: flex;
+    flex-direction: row;
+    /* gap: 10px; */
+}
+
+#section1 #sub-section1{
+    display: flex;
+    justify-content: center;
+    flex-direction: row; 
+    /* border: 2px solid; */
+    /* gap: 30px; */
+    /* width: 50px; */
+    margin-top: 40px;
+    /* margin-left: 30px; */
+    padding-left: 40px;
+    padding-left: 40px;
+}
+
+#section1 #sub-section1 button{
+    display: flex;
+    /* justify-content: center; */
+    flex-direction: row;
+    /* border: 2px solid; */
+    width: 140px;
+    /* margin-left: 30px; */
+    background-color: transparent;
+    border-color: transparent;
+    /* gap: 10px; */
+}
+
+#section1 #sub-section1 button a{
+    display: flex;
+    flex-direction: row;
+    text-decoration: none;
+    color: #002b11;
+    cursor: pointer;
+    font-size: medium;
+    font-weight: 400;
+    padding-top: 10px;
+    gap: 2px;
+}
+
+#section1 #sub-section1 button a p{
+    padding-top: 5px;
+}
+
+#bn1{
+    text-decoration: underline;
+}
+
+#button1{
+    margin-left: 250px;
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    margin-top: 20px;
+    /* border: 2px solid; */
+    width:120vh;
+    height: 60px;
+    box-shadow: 0 2px 3px #00000026;
+    border: #dfe1df;
+    border-radius: 100px;
+    background-color: #f7f7f7;
+    text-align: left;
+    color: #002b11;
+    /* padding-right: 40px; */
+}
+
+#button1 svg{
+    /* margin-right: 530px; */
+    margin-top: 18px;
+}
+
+#button1 input{
+    background-color: #f7f7f7;
+    border: transparent;
+    /* margin-right: 400px; */
+    /* padding-right: 100px; */
+    /* border: 2px solid; */
+    width: 600px;
+    font-size: medium;
+    font-weight: 400;
+    /* padding-left: 20px; */
+    margin-left: 10px;
+}
+
+#button1 p{
+    border: 1.5px solid #00ab42;
+    width: 100px;
+    padding-top: 15px;
+    height: 40px;
+    margin-top: 4px;
+    margin-left: 45px;
+    padding-left: 25px;
+    padding-bottom: 34px;
+    border-radius: 1000px;
+    background-color: #00eb5b;
+    /* border-color: #00ab42; */
+    color: #002b11;
+    cursor: pointer;
+    font: normal 700 16px / 21px "Trip Sans VF", "Trip Sans", arial, sans-serif;
+} 
+
+#button1 p:hover{
+    background-color: #00c237;
+}
+
+
+
+
+#sub-section2{
+    /* border: 2px solid; */
+    width: 87%;
+    height: 65vh;
+    margin-left: 70px;
+    margin-top: 65px;
+    background-color: #00eb5b;
+    border-radius: 8px;
+        cursor: pointer;
+        font-family: "Trip Sans VF", "Trip Sans", Arial, sans-serif;
+        display: flex;
+        list-style: none;
+
+}
+
+#sub-section2 li{
+    height: inherit;
+    flex: 1;
+}
+
+#sub-section2 li:nth-child(1) img{
+    /* background-image: url("../Images/sub-section2-img.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center; */
+    /* margin-bottom: 60px; */
+    /* padding-left: 80px; */
+    /* border: 2px solid; */
+    height: 380px;
+    width: 540px;
+    margin-top: 30px;
+    margin-left: 25px;
+    border-radius: 8px;
+    cursor: pointer;
+
+
+}
+
+#sub-section2 li:nth-child(1){
+    /* border-radius: 8px; */
+}
+
+
+#sub-section2 li:nth-child(2){
+    padding-top: 60px;
+     padding-left: 40px;
+    /* margin-left: 40px;  */
+}
+
+#sub-section2 li:nth-child(2) p{
+    color: #002b11;
+    font-size: 56px;
+    letter-spacing: -1.12px;
+    line-height: 80%;
+    /* width: 98%; */
+    font-weight: 800;
+    text-align: center;
+    cursor: pointer;
+}
+
+#sub-section2 li:nth-child(2) p + p{
+    font: normal 400 20px / 24px "Trip Sans VF", "Trip Sans", arial, sans-serif;
+    font-size: normal;
+    cursor: pointer;
+    padding-top: 30px;
+}
+
+#sub-section2 li:nth-child(2) button{
+    background-color: #002b11;
+    border: #002b11;
+    color: #f7f7f7;
+    border-radius: 1000px;
+    padding: 13.5px 24px;
+    margin-top: 30px;
+    margin-left: 180px;
+    cursor: pointer;
+}
+
+#sub-section2 li:nth-child(2) button:hover{
+     background-color: #055d43;
+}
+
+#section2{
+    /* border: 2px solid; */
+    height: 86vh;
+    width: 100%;
+    /* font-family: "Trip Sans VF", "Trip Sans", Arial, sans-serif; */
+    padding-left: 60px;
+    padding-top: 30px;
+    
+    
+}
+
+
+
+#section2 ul{
+    display: flex;
+    justify-content: space-around;
+    flex-direction: row;
+    margin-top: 20px;
+    gap:10px ;
+    margin-right: 40px;
+    list-style: none;
+}
+
+#section2 h2{
+    font: normal 800 20px / 24px "Trip Sans VF", "Trip Sans", arial, sans-serif;
+    color: #002b11;
+    font-weight: bold;
+    /* font-size: 1.5em; */
+    /* padding-left: 30px; */
+
+}
+
+#section2 p{
+    font:normal 400 16px / 24px "Trip Sans VF", "Trip Sans", arial, sans-serif;
+    color: #38443a;
+    padding-top: 10px;
+}
+
+#section2 ul li:nth-child(1){
+    background:linear-gradient(to top,rgba(0,0,0,0.6),rgba(0,0,0,0),rgba(0,0,0,0)),url("../Images/section2-1.jpg");
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    height: 300px;
+    width: 270px;
+    border-radius: 8px;
+    
+}
+
+#section2 ul li:nth-child(2){
+    background:linear-gradient(to top,rgba(0,0,0,0.6),rgba(0,0,0,0),rgba(0,0,0,0)),url("../Images/section2-2.jpg");
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    height: 300px;
+    width: 270px;
+    border-radius: 8px;
+}
+
+#section2 ul li:nth-child(3){
+    background:linear-gradient(to top,rgba(0,0,0,0.6),rgba(0,0,0,0),rgba(0,0,0,0)),url("../Images/section2-3.jpg");
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    height: 300px;
+    width: 270px;
+    border-radius: 8px;
+}
+
+#section2 ul li:nth-child(4){
+    background:linear-gradient(to top,rgba(0,0,0,0.6),rgba(0,0,0,0),rgba(0,0,0,0)),url("../Images/section2-4.jpg");
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    height: 300px;
+    width: 270px;
+    border-radius: 8px;
+}
+
+
+
+
+#section2 ul li a{
+    text-decoration: none;
+    /* background: linear-gradient(to top,rgba(0, 0, 0, .6) 0,rgba(0, 0, 0, .6)); */
+}
+
+#section2 ul li:hover{
+    cursor: pointer;
+    opacity: 0.9;
+}
+
+#section2 ul li a p{
+    font: normal 600 28px / 28px "Trip Sans VF", "Trip Sans", arial, sans-serif;
+    color: #fff;
+    position: absolute;
+    top: 187vh;
+    
+
+}
+
+
+
+#section2 button{
+    color: #002b11;
+    height: 40px;
+    width: 40px;
+    cursor: pointer;
+    border-radius: 1000px;
+    position: absolute;
+    top: 170vh;
+    left: 180vh;
+    border-color: #002b11;
+    border: 1px solid;
+}
+
+#section2 #btm{
+    width: 728px;
+    height: 90px;
+    cursor: pointer;
+    margin-top: 30px;
+    margin-left: 190px;
+
+}
+
+#section3{
+    /* border: 2px solid; */
+    height: 82vh;
+    width: 100%;
+    padding-left: 60px;
+    padding-top: 10px;
+}
+
+#section3 h2{
+    font: normal 800 20px / 24px "Trip Sans VF", "Trip Sans", arial, sans-serif;
+    color: #002b11;
+
+}
+
+#section3 p{
+    padding-top: 6px;
+    font: normal 400 16px / 24px "Trip Sans VF", "Trip Sans", arial, sans-serif;
+    color: #38443a;
+}
+
+#section3 ul li{
+    padding: 10px;
+    list-style: none;
+    /* display: flex;
+    gap: 10px; */
+    margin-top: 10px;
+}
+#section3 ul li:hover{
+    opacity: 0.8;
+}
+
+#section3 ul{
+    display: flex;
+    gap: 10px;
+}
+
+#section3 ul li a{
+    text-decoration: none;
+
+}
+
+#section3 ul li a img{
+    /* border: 2px solid; */
+    height: 270px;
+    width: 270px;
+    border-radius: 8px;
+}
+
+#section3 ul li:nth-child(1) a button{
+    background-color: #fff;
+    color:#002b11;
+    border-radius: 50px;
+    padding: 5px;
+    border: 1.5px solid transparent;
+    /* margin-right: 50px; */
+    position: absolute;
+    top: 233vh;
+    /* bottom: 400px; */
+    right: 1050px;
+    /* right: 100px; */
+    cursor: pointer;
+}
+
+#section3 ul li a #ptag{
+    /* text-decoration: none; */
+    cursor: pointer;
+    font: normal 700 18px / 22px "Trip Sans VF", "Trip Sans", arial, sans-serif;
+    color: #002b11;
+    font-style: normal;
+}
+
+#section3 ul li a div{
+    display: flex;
+    gap: 5px;
+}
+
+#section3 ul li a div span{
+    color: #38443a;
+    cursor: pointer;
+    font:  400 14px / 18px "Trip Sans VF", "Trip Sans", arial, sans-serif;
+}
+
+#section3 ul li a div svg{
+    fill: #00852f;
+    margin-top: 4px;
+    font-size: medium;
+}
+
+#section3 ul li a div p{
+    font-size: medium;
+    font: normal 400 14px / 18px "Trip Sans VF", "Trip Sans", arial, sans-serif;
+    color: #38443a;
+    cursor: pointer;
+    /* padding-bottom: 10px; */
+}
+
+#section3 ul li a p{
+    font: normal 700 14px / 18px "Trip Sans VF", "Trip Sans", arial, sans-serif;
+    color: #002b11;
+    cursor: pointer;
+}
+
+#section3 ul li:nth-child(2) a button{
+     background-color: #fff;
+    color:#002b11;
+    border-radius: 50px;
+    padding: 5px;
+    border: 1.5px solid transparent;
+    /* margin-right: 50px; */
+    position: absolute;
+    top: 233vh;
+    /* bottom: 400px; */
+    right: 750px;
+    cursor: pointer;
+}
+
+#section3 ul li:nth-child(3) a button{
+     background-color: #fff;
+    color:#002b11;
+    border-radius: 50px;
+    padding: 5px;
+    border: 1.5px solid transparent;
+    /* margin-right: 50px; */
+    position: absolute;
+    top: 233vh;
+    /* bottom: 400px; */
+    right: 450px;
+    cursor: pointer;
+}
+
+#section3 ul li:nth-child(4) a button{
+     background-color: #fff;
+    color:#002b11;
+    border-radius: 50px;
+    padding: 5px;
+    border: 1.5px solid transparent;
+    /* margin-right: 50px; */
+    position: absolute;
+    top: 233vh;
+    /* bottom: 400px; */
+    right: 150px;
+    cursor: pointer;
+}
+
+
+/* #section3 button{
+    color: #002b11;
+    height: 30px;
+    width: 30px;
+    cursor: pointer;
+    border-radius: 1000px;
+    border-color: #002b11;
+     position: relative;
+    left: 900px;
+    position: absolute;
+    left: 1000px;
+
+} */
+
+
+#sub-section4{
+    /* border: 2px solid; */
+    height: 70vh;
+    width: 75%;
+    
+    
+    border-radius: 12px;
+    margin-left: 150px;
+    /* margin-left: 60px; */
+    /* background: linear-gradient(to top,rgba(0,0,0,0.42) 0,rgba(0,0,0,0.42) 96px,rbga(0,0,0,0.42) calc(100%-96px),rgba(0,0,0,0) 100%); */
+     background: linear-gradient(
+  to top,
+  rgba(0, 0, 0, 0.42) 0,
+  rgba(0, 0, 0, 0.42) 40px,
+  rgba(0, 0, 0, 0.42) calc(100% - 460px),
+  rgba(0, 0, 0, 0) 100%
+),url("../Images/section4-img.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+  padding-top: 310px;
+  padding-left: 30px;
+}
+
+/* #section4 img{
+    border: 2px solid;
+    height: 75vh;
+    width: 90%;
+    margin-left: 60px;
+    border-radius: 12px;
+    background: linear-gradient(
+  to top,
+  rgba(0, 0, 0, 0.42) 0,
+  rgba(0, 0, 0, 0.42) 40px,
+  rgba(0, 0, 0, 0.42) calc(100% - 40px),
+  rgba(0, 0, 0, 0) 100%
+);
+
+
+    
+} */
+
+#sub-section4 img{
+    position: absolute;
+    top: 305vh;
+    height: 82px;
+    width: 65px;
+    left: 1100px;
+
+}
+
+#section4 h2{
+    font: normal 800 40px / 40px "Trip Sans VF", "Trip Sans", arial, sans-serif;
+    letter-spacing: .02em;
+    color: #fff;
+
+}
+
+#section4 p{
+    font:  400 20px / 24px "Trip Sans VF", "Trip Sans", arial, sans-serif;
+    color: #fff;
+    padding-top: 5px;
+    /* padding-left: 20px; */
+}
+
+#section4 button{
+    border: 2px solid;
+    background-color: #fff;
+    color: #002b11;
+    padding: 13.5px 24px;
+    border-radius: 1000px;
+    cursor: pointer;
+    font-size: medium;
+    font:  700 16px / 21px "Trip Sans VF", "Trip Sans", arial, sans-serif;
+    margin-top: 20px;
+    border-color: transparent;
+    /* transition: color .1s linear, background-color .1s linear, border-color .1s linear; */
+}
+
+#section4 button:hover{
+    background-color: #e0e0e0;
+}
+
+#section5{
+    /* border: 2px solid; */
+    height: 70vh;
+    width: 100%;
+    background-color: #f7f7f7;
+    padding-left: 150px;
+    padding-top: 30px;
+}
+
+#section5 h2{
+    font: normal 800 20px / 24px "Trip Sans VF", "Trip Sans", arial, sans-serif;
+    color: #002b11;
+    font-size: medium;
+    font-weight: bold;
+    /* padding-top: 30px; */
+}
+
+#section5 ul{
+    display: flex;
+    gap: 20px;
+    padding-top: 30px;
+    list-style: none;
+}
+
+#section5 ul li a img{
+    /* border: 2px solid; */
+    height: 220px;
+    width: 350px;
+    border-radius: 8px;
+}
+
+#section5 ul li:hover{
+    opacity: 0.8;
+}
+
+#section5 ul li a + a:hover{
+    text-decoration: underline;
+}
+
+#section5 ul li a{
+    text-decoration: none;
+}
+
+#section5 ul li a p{
+    /* text-decoration: none; */
+    font: normal 700 18px / 22px "Trip Sans VF", "Trip Sans", arial, sans-serif;
+    color: #002b11;
+    cursor: pointer;
+    text-align: center;
+    padding-top: 15px;
+}
+
+#btn1 {
+     background-color: #fff;
+    color:#002b11;
+    border-radius: 50px;
+    padding: 5px;
+    border: 1.5px solid transparent;
+    /* margin-right: 50px; */
+    position: absolute;
+    top: 385vh;
+    /* bottom: 400px; */
+    right: 890px;
+    cursor: pointer;
+}
+
+#btn2{
+    background-color: #fff;
+    color:#002b11;
+    border-radius: 50px;
+    padding: 5px;
+    border: 1.5px solid transparent;
+    /* margin-right: 50px; */
+    position: absolute;
+    top: 385vh;
+    /* bottom: 400px; */
+    right: 520px;
+    cursor: pointer;
+}
+
+#btn3{
+    background-color: #fff;
+    color:#002b11;
+    border-radius: 50px;
+    padding: 5px;
+    border: 1.5px solid transparent;
+    /* margin-right: 50px; */
+    position: absolute;
+    top: 385vh;
+    /* bottom: 400px; */
+    right: 150px;
+    cursor: pointer;
+}
+
+#section6{
+    /* border: 2px solid; */
+    height: 88vh;
+    width: 80%;
+    padding-left: 60px;
+    padding-top: 10px;
+    
+}
+
+
+#section6 h2{
+    font: normal 800 20px / 24px "Trip Sans VF", "Trip Sans", arial, sans-serif;
+    color: #002b11;
+
+}
+
+#section6 p{
+    padding-top: 6px;
+    font: normal 400 16px / 24px "Trip Sans VF", "Trip Sans", arial, sans-serif;
+    color: #38443a;
+}
+
+#section6 ul li{
+    padding: 10px;
+    list-style: none;
+    /* display: flex;
+    gap: 10px; */
+    margin-top: 10px;
+}
+
+#section6 ul li:hover{
+    opacity: 0.8;
+}
+
+#section6 ul{
+    display: flex;
+    gap: 10px;
+}
+
+#section6 ul li a{
+    text-decoration: none;
+
+}
+
+#section6 ul li a img{
+    /* border: 2px solid; */
+    height: 270px;
+    width: 270px;
+    border-radius: 8px;
+}
+
+#section6 ul li:nth-child(1) a button{
+    background-color: #fff;
+    color:#002b11;
+    border-radius: 50px;
+    padding: 5px;
+    border: 1.5px solid transparent;
+    /* margin-right: 50px; */
+    position: absolute;
+    top: 455vh;
+    /* bottom: 400px; */
+    right: 1050px;
+    cursor: pointer;
+}
+
+#section6 ul li a #ptag{
+    /* text-decoration: none; */
+    cursor: pointer;
+    font: normal 700 18px / 22px "Trip Sans VF", "Trip Sans", arial, sans-serif;
+    color: #002b11;
+    font-style: normal;
+}
+
+#section6 ul li a div{
+    display: flex;
+    gap: 5px;
+}
+
+#section6 ul li a div span{
+    color: #38443a;
+    cursor: pointer;
+    font:  400 14px / 18px "Trip Sans VF", "Trip Sans", arial, sans-serif;
+}
+
+#section6 ul li a div svg{
+    fill: #00852f;
+    margin-top: 4px;
+    font-size: medium;
+}
+
+#section6 ul li a div p{
+    font-size: medium;
+    font: normal 400 14px / 18px "Trip Sans VF", "Trip Sans", arial, sans-serif;
+    color: #38443a;
+    cursor: pointer;
+    /* padding-bottom: 10px; */
+}
+
+#section6 ul li a p{
+    font: normal 700 14px / 18px "Trip Sans VF", "Trip Sans", arial, sans-serif;
+    color: #002b11;
+    cursor: pointer;
+}
+
+#section6 ul li:nth-child(2) a button{
+     background-color: #fff;
+    color:#002b11;
+    border-radius: 50px;
+    padding: 5px;
+    border: 1.5px solid transparent;
+    /* margin-right: 50px; */
+    position: absolute;
+    top: 455vh;
+    /* bottom: 400px; */
+    right: 750px;
+    cursor: pointer;
+}
+
+#section6 ul li:nth-child(3) a button{
+     background-color: #fff;
+    color:#002b11;
+    border-radius: 50px;
+    padding: 5px;
+    border: 1.5px solid transparent;
+    /* margin-right: 50px; */
+    position: absolute;
+    top: 455vh;
+    /* bottom: 400px; */
+    right: 450px;
+    cursor: pointer;
+}
+
+#section6 ul li:nth-child(4) a button{
+     background-color: #fff;
+    color:#002b11;
+    border-radius: 50px;
+    padding: 5px;
+    border: 1.5px solid transparent;
+    /* margin-right: 50px; */
+    position: absolute;
+    top: 455vh;
+    /* bottom: 400px; */
+    right: 150px;
+    cursor: pointer;
+}
+
+#section6 ul li a #s1 , #s2 , #s3 , #s4{
+    font: normal 700 12px / 16px "Trip Sans VF", "Trip Sans", arial, sans-serif;
+    color: #002b11;
+    cursor: pointer;
+    /* border: 2px solid; */
+    background-color: #f7f7f7;
+    border-radius: 4px;
+    padding: 4px;
+
+}
+
+#section7{
+    /* border: 2px solid; */
+    height: 65vh;
+    width: 100%;
+    padding-left: 65px;
+    padding-top: 20px;
+
+}
+
+#section7 ul{
+    display: flex;
+    /* border: 2px solid;
+    height: 270px;
+    width: 270px; */
+    gap: 15px;
+    list-style: none;
+    padding-top: 20px;
+}
+
+#section7 ul li:hover{
+    opacity: 0.8;
+}
+#section7 ul li:nth-child(1){
+    background:linear-gradient(to top,rgba(0,0,0,0.6),rgba(0,0,0,0),rgba(0,0,0,0)),url("../Images/section7-1.jpg");
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    height: 270px;
+    width: 270px;
+    border-radius: 8px;
+}
+
+#section7 ul li:nth-child(2){
+    background:linear-gradient(to top,rgba(0,0,0,0.6),rgba(0,0,0,0),rgba(0,0,0,0)),url("../Images/section7-2.jpg");
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    height: 270px;
+    width: 270px;
+    border-radius: 8px;
+}
+
+#section7 ul li:nth-child(3){
+    background:linear-gradient(to top,rgba(0,0,0,0.6),rgba(0,0,0,0),rgba(0,0,0,0)),url("../Images/section7-3.jpg");
+      background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    height: 270px;
+    width: 270px;
+    border-radius: 8px;
+}
+#section7 ul li:nth-child(4){
+    background:linear-gradient(to top,rgba(0,0,0,0.6),rgba(0,0,0,0),rgba(0,0,0,0)),url("../Images/section7-4.jpg");
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    height: 270px;
+    width: 270px;
+    border-radius: 8px;
+}
+/* #section7 ul li img{
+    border: 2px solid;
+    height: 270px;
+    width: 270px;
+    border-radius: 8px;
+
+} */
+
+#section7 h2{
+    font: normal 800 20px / 24px "Trip Sans VF", "Trip Sans", arial, sans-serif;
+    color: #002b11;
+    font-size: medium;
+}
+
+#section7 ul li a p{
+    font: normal 800 28px / 28px "Trip Sans VF", "Trip Sans", arial, sans-serif;
+    letter-spacing: .02em;
+    color: #fff;
+    cursor: pointer;
+    font-size: 20px;
+    position: absolute;
+    top: 574vh;
+    /* left: 20px; */
+    padding-left: 20px;
+}
+
+#section7 ul li a{
+    text-decoration: none;
+}
+
+#section8{
+    /* border: 2px solid; */
+    height: 93vh;
+    width: 90%;
+    margin-left: 60px;
+    background-color: #f7f7f7;
+    display: flex;
+    margin: 15px auto;
+    /* gap: 30px; */
+}
+
+#section8 ul{
+    display: flex;
+    list-style: none;
+}
+#section8 ul li{
+    height: inherit;
+    flex: 1;
+}
+
+#section8 ul li:nth-child(1){
+    /* border: 2px solid; */
+    height: 580px;
+    width: 750px;
+    background-image: url("../Images/section8.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    margin: 20px;
+}
+
+/* #section8 ul li:nth-child(2){
+    border: 2px solid; 
+    gap: 30px; 
+} */
+
+
+#section8 ul li:nth-child(2) #div1{
+    /* border: 2px solid; */
+    /* padding: 200px; */
+    padding-top: 210px;
+    padding-left: 200px;
+    /* padding-right: 100px; */
+}
+
+#section8 ul li:nth-child(2) #div1 img{
+    height: 25px;
+    width: 25px;
+}
+
+#section8 ul li:nth-child(2) #div1{
+    display: flex;
+}
+
+#section8 ul li:nth-child(2) #div1 p{
+    font: normal 400 16px / 24px "Trip Sans VF", "Trip Sans", arial, sans-serif;
+    color: #38443a;
+    padding-left: 10px;
+}
+
+#section8 ul li:nth-child(2) #div1 p a{
+    cursor: pointer;
+    color: #002b11;
+    font: normal 400 16px / 24px "Trip Sans VF", "Trip Sans", arial, sans-serif;
+}
+
+#section8 ul li:nth-child(2) #div2 h2{
+    font: normal 700 32px / 38px "Trip Sans VF", "Trip Sans", arial, sans-serif;
+    color: #002b11;
+    text-align: center;
+    padding-top: 10px;
+}
+
+#section8 ul li:nth-child(2) #div2 p{
+    font: normal 400 16px / 24px "Trip Sans VF", "Trip Sans", arial, sans-serif;
+    color: #38443a;
+    text-align: center;
+    padding-top: 5px;
+}
+
+#section8 ul li:nth-child(2) #div2 span a{
+    cursor: pointer;
+    background-color: #002b11;
+    border-color: #002b11;
+    color: #f7f7f7;
+    border-radius: 1000px;
+    padding: 13.5px 24px;
+    text-decoration: none;
+    
+
+}
+
+#section8 ul li:nth-child(2) #div2 span a:hover{
+    background-color: #145c3a;
+}
+
+#section8 ul li:nth-child(2) #div2 span{
+    /* padding-top: 100px; */
+    margin-left: 230px;
+    position: relative;
+    top: 30px;
+}
+
+
+#section9{
+    /* border: 2px solid; */
+    height: 98vh;
+    width: 100%;
+    background-color: #002b11;
+    margin-top: 50px;
+    display: flex;
+}
+
+#section9 #sub-section9-2{
+    background-image: url("../Images/bg-section9.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: 0;
+            height: 650px;
+            padding-top: 0;
+            width: 700px;
+            /* margin-left: 300px; */
+}
+
+#section9 #sub-section9-1{
+    padding-top: 40px;
+    padding-left: 70px;
+}
+
+#section9 #sub-section9-1 img{
+        height: 86px;
+    width: 65px;
+
+}
+
+#section9 #sub-section9-1 h2{
+    font: normal 900 62px / 68px "Trip Sans VF", "Trip Sans", arial, sans-serif;
+    color: #fff;
+    /* font-size: medium; */
+
+}
+
+#section9 #sub-section9-1 p{
+    font: normal 800 20px / 24px "Trip Sans VF", "Trip Sans", arial, sans-serif;
+    color: #fff;
+    font-size: medium;
+    padding-top: 20px;
+}
+
+#section9 #sub-section9-1 a{
+    text-decoration: none;
+    background-color: #fff;
+    color: #002b11;
+    border-radius: 1000px;
+    padding: 17.5px 24px;
+    border-color: #fff;
+    cursor: pointer;
+    text-align: center;
+    /* margin-top: 30px; */
+    /* margin-left: 30px; */
+    position: relative;
+    top: 30px;
+}
+
+#section9 #sub-section9-1 a:hover{
+    background-color: #e0e0e0;
+}
+
+#section9 #sub-section9-1 a span{
+    font: normal 700 16px / 21px "Trip Sans VF", "Trip Sans", arial, sans-serif;
+    color: #002b11;
+}
+
+#section10{
+    /* border: 2px solid; */
+    height: 90vh;
+    width: 100%;
+    padding-top: 70px;
+    padding-left: 50px;
+}
+
+#section10 ul{
+    display: flex;
+    list-style: none;
+    gap: 18px;
+}
+
+#section10 ul li:nth-child(1){
+    background:linear-gradient(to top,rgba(0,0,0,0.6),rgba(0,0,0,0),rgba(0,0,0,0)),url("../Images/section102-1.jpg");
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    height: 350px;
+    width: 275px;
+    border-radius: 8px;
+}
+
+#section10 ul li:nth-child(2){
+    background:linear-gradient(to top,rgba(0,0,0,0.6),rgba(0,0,0,0),rgba(0,0,0,0)),url("../Images/section102-2.jpg");
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    height: 350px;
+    width: 275px;
+    border-radius: 8px;
+}
+#section10 ul li:nth-child(3){
+    background:linear-gradient(to top,rgba(0,0,0,0.6),rgba(0,0,0,0),rgba(0,0,0,0)),url("../Images/section102-3.jpg");
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    height: 350px;
+    width: 275px;
+    border-radius: 8px;
+}
+#section10 ul li:nth-child(4){
+    background:linear-gradient(to top,rgba(0,0,0,0.6),rgba(0,0,0,0),rgba(0,0,0,0)),url("../Images/section102-4.jpg");
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    height: 350px;
+    width: 275px;
+    border-radius: 8px;
+}
+/* #section10 ul li a img{
+    border: 2px solid;
+    height: 350px;
+    width: 275px;
+    margin-top: 40px;
+    border-radius: 8px;
+    margin-right: 15px;
+    cursor: pointer;
+} */
+
+#section10 ul li:hover{
+    opacity: 0.9;
+}
+
+#section10 h2{
+    font: normal 800 28px / 34px "Trip Sans VF", "Trip Sans", arial, sans-serif;
+    color: #002b11;
+    /* font-size: medium; */
+}
+
+#section10 ul li a{
+    text-decoration: none;
+    margin-top: 40px;
+}
+
+#section10 ul li a p{
+    font: normal 400 16px / 24px "Trip Sans VF", "Trip Sans", arial, sans-serif;
+    color: #002b11;
+    padding-top: 330px;
+}
+
+#section10 ul li a span{
+    /* border: 2px solid #00c237; */
+    font: normal 800 20px / 24px "Trip Sans VF", "Trip Sans", arial, sans-serif;
+    color: #fff;
+    cursor: pointer;
+    /* font-size: medium; */
+    /* margin-top: 500px; */
+    /* padding-top: -100px; */
+    position: relative;
+    top: 310px;
+    left: 15px;
+   
+}
+
+/* #section10 ul li a #span1{
+    position: absolute;
+    top: 868vh;
+    right: 995px;
+}
+
+#section10 ul li a #span2{
+    position: absolute;
+    top: 868vh;
+    right: 700px;
+}
+
+#section10 ul li a #span3{
+    position: absolute;
+    top: 868vh;
+    right: 380px;
+}
+
+#section10 ul li a #span4{
+    position: absolute;
+    top: 868vh;
+    right: 120px;
+} */
+
+#section11{
+      /* border: 2px solid; */
+    height: 68vh;
+    width: 100%;
+    background-color: #f7f7f7;
+     padding-top: 30px;
+    padding-left: 40px;
+}
+
+#section110{
+   
+    display: flex;
+    gap: 100px;
+    /* padding-top: 30px; */
+    /* padding-left: 40px; */
+}
+
+#section110 #sub-section111{
+    display: flex;
+    gap: 40px;
+}
+
+#list1 ul{
+    list-style: none;
+}
+
+#list2 ul{
+    list-style: none;
+}
+#list2 p{
+    font: normal 400 16px / 24px "Trip Sans VF", "Trip Sans", arial, sans-serif;
+    color: #38443a;
+}
+
+#list1 p{
+       font: normal 400 16px / 24px "Trip Sans VF", "Trip Sans", arial, sans-serif;
+    color: #38443a;
+}
+
+
+#list1 ul li{
+    font-weight: 400;
+    color: #002b11;
+    font-size: 16px;
+    line-height: 1.5;
+    /* font: normal 400 14px / 18px "Trip Sans VF", "Trip Sans", arial, sans-serif; */
+}
+
+#list2 ul li{
+    font-weight: 400;
+    color: #002b11;
+    font-size: 15px;
+    line-height: 1.5;
+    /* font: normal 400 14px / 18px "Trip Sans VF", "Trip Sans", arial, sans-serif; */
+}
+
+#list1 ul li a{
+    text-decoration: none;
+    color:#002b11 ;
+}
+
+#list2 ul li a{
+    text-decoration: none;
+    color:#002b11 ;
+}
+
+#list1 ul li a:hover{
+    text-decoration: underline;
+}
+
+#list2 ul li a:hover{
+    text-decoration: underline;
+}
+
+#sub-section112 #list3 p{
+    font: normal 400 16px / 24px "Trip Sans VF", "Trip Sans", arial, sans-serif;
+    color: #38443a;
+
+}
+
+#sub-section112 #list3 ul{
+    list-style: none;
+}
+
+#sub-section112 #list3 ul li{
+    /* padding-top: 10px; */
+    font-weight: 400;
+    color: #002b11;
+    font-size: 16px;
+    line-height: 1.5;
+
+}
+
+#sub-section112 #list3 ul li a{
+    text-decoration: none;
+    color:#002b11 ;
+}
+
+#sub-section112 #list3 ul li a:hover{
+    text-decoration: underline;
+}
+
+#sub-section112 #list4 {
+    padding-top: 10px;
+}
+
+#sub-section112 #list4 p{
+    font: normal 400 16px / 24px "Trip Sans VF", "Trip Sans", arial, sans-serif;
+    color: #38443a;
+
+}
+
+#sub-section112 #list4 ul{
+    list-style: none;
+}
+
+#sub-section112 #list4 ul li{
+    /* padding-top: 10px; */
+    font-weight: 400;
+    color: #002b11;
+    font-size: 16px;
+    line-height: 1.5;
+
+}
+
+#sub-section112 #list4 ul li a{
+    text-decoration: none;
+    color:#002b11 ;
+}
+
+#sub-section112 #list4 ul li a:hover{
+    text-decoration: underline;
+}
+
+#section110 #right{
+    padding-left: 80px;
+}
+
+#section110 #right p{
+    font: normal 400 16px / 24px "Trip Sans VF", "Trip Sans", arial, sans-serif;
+    color: #38443a;
+}
+
+#section110 #right p + p{
+    padding-top: 10px;
+    font: normal 400 14px / 18px "Trip Sans VF", "Trip Sans", arial, sans-serif;
+    color: #38443a;
+    /* font-size: medium; */
+}
+
+#section110 #right p + p a{
+    color: #002b11;
+    font: normal 400 14px / 18px "Trip Sans VF", "Trip Sans", arial, sans-serif;
+}
+
+#footer-logo{
+    padding-top: 8px;
+    display: flex;
+}
+
+#footer-logo img{
+    height: 40px;
+    width: 40px;
+}
+
+#footer-logo p{
+    font: normal 700 12px / 16px "Trip Sans VF", "Trip Sans", arial, sans-serif;
+    color: #38443a;
+    padding-left: 12px;
+    padding-top: 8px;
+}
+
+#footer-links a{
+    font: normal 700 16px / 21px "Trip Sans VF", "Trip Sans", arial, sans-serif;
+    color: #002b11;
+    text-align: left;
+    cursor: pointer;
+    /* gap: 16px; */
+    padding-left: 16px;
+}
+
+#footer-links div{
+    padding-top: 3px;
+
+}
+
+#footer-dis p{
+    font: normal 400 14px / 18px "Trip Sans VF", "Trip Sans", arial, sans-serif;
+    color:#38443a;
+    
+}
+
+#footer-dis a{
+    font: normal 700 16px / 21px "Trip Sans VF", "Trip Sans", arial, sans-serif;
+    color: #002b11;
+    cursor: pointer;
+    text-align: center;
+}
+
+#footer-dis svg{
+    /* padding-top: 20px; */
+    position: relative;
+    top: 5px;
+}
+
+#footer{
+    display: flex;
+    gap: 25px;
+    /* padding-top: 20px; */
+}
+#footer-selects{
+    display: flex;
+    gap: 13px;
+}
+#footer-selects button{
+    padding: 6.5px 14px 4.5px;
+    background-color: #fff;
+    border-radius: 12px;
+    color: #002b11;
+    cursor: pointer;
+    border: 2px solid #768a79;
+    display: flex;
+    gap: 100px;
+}
+
+#footer-selects button p{
+    font: normal 700 16px / 21px "Trip Sans VF", "Trip Sans", arial, sans-serif;
+    color: #002b11;
+    cursor: pointer;
+}
+
+#footer-selects button svg{
+    fill: currentColor;
+    height: 20px;
+    width: 20px;
+    color: #002b11;
+    cursor: pointer;
+    /* padding-left: 40px; */
+}
+
+#footer-selects button:hover{
+    background-color: #dfe6e0; 
+  border-color: #145c3a;
+}
+
+#footer-icons{
+    padding-top: 15px;
+    padding-left: 60px;
+}
+
+#footer-icons a{
+    padding-left: 20px;
+}
